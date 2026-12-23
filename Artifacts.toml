@@ -1,190 +1,200 @@
 [[SCS_GPU]]
 arch = "x86_64"
 cuda = "11.4"
-git-tree-sha1 = "682c9c8ff6c3895f0b6f2ff3192707a66e81b93e"
+git-tree-sha1 = "35f71bc4ef546967f979f7ddca5a6386b65da9ed"
 libc = "glibc"
 os = "linux"
 
     [[SCS_GPU.download]]
-    sha256 = "1b531a02fef1ce71cb7c13bbc1b9883b14f2b69c6874252fd6a1d72c9db070f1"
-    url = "https://github.com/JuliaBinaryWrappers/SCS_GPU_jll.jl/releases/download/SCS_GPU-v300.300.100+0/SCS_GPU.v300.300.100.x86_64-linux-gnu-cuda+11.4.tar.gz"
+    sha256 = "85f78f3f1a984cf90ccef596040ea3087f53eee5aba8ccb0aff48f6da25f5572"
+    url = "https://github.com/JuliaBinaryWrappers/SCS_GPU_jll.jl/releases/download/SCS_GPU-v300.400.0+0/SCS_GPU.v300.400.0.x86_64-linux-gnu-cuda+11.4.tar.gz"
 [[SCS_GPU]]
 arch = "x86_64"
 cuda = "11.5"
-git-tree-sha1 = "eb6ccd9e4d7dc52b3bd9c2d420d420b348bde6e9"
+git-tree-sha1 = "cd417e6e7af266dce01a4187acb7cbe1bb945581"
 libc = "glibc"
 os = "linux"
 
     [[SCS_GPU.download]]
-    sha256 = "bb78734a8132fb4acdcf11547a0dbf2a7d8eb9dd8b10eb581a959f3c5f37ee9e"
-    url = "https://github.com/JuliaBinaryWrappers/SCS_GPU_jll.jl/releases/download/SCS_GPU-v300.300.100+0/SCS_GPU.v300.300.100.x86_64-linux-gnu-cuda+11.5.tar.gz"
+    sha256 = "0dfe28c9cf4ee7449d2eceb76b76c56cfaea6c876b9cb0227f05202396862144"
+    url = "https://github.com/JuliaBinaryWrappers/SCS_GPU_jll.jl/releases/download/SCS_GPU-v300.400.0+0/SCS_GPU.v300.400.0.x86_64-linux-gnu-cuda+11.5.tar.gz"
 [[SCS_GPU]]
 arch = "x86_64"
 cuda = "11.6"
-git-tree-sha1 = "f2b38d0bc7953622d2d99057c60afb0e0c0674ed"
+git-tree-sha1 = "54192ff720bd2ee7cad41fc3d8d15ef5327e256e"
 libc = "glibc"
 os = "linux"
 
     [[SCS_GPU.download]]
-    sha256 = "83f37c240cb965a6b4b61e06cfe58226a5ea2a80f7d0c2ba3445738eaf790e95"
-    url = "https://github.com/JuliaBinaryWrappers/SCS_GPU_jll.jl/releases/download/SCS_GPU-v300.300.100+0/SCS_GPU.v300.300.100.x86_64-linux-gnu-cuda+11.6.tar.gz"
+    sha256 = "ae9be278abfd78765604487082aa9c596574b8200199150d0ba9fb3733f9962b"
+    url = "https://github.com/JuliaBinaryWrappers/SCS_GPU_jll.jl/releases/download/SCS_GPU-v300.400.0+0/SCS_GPU.v300.400.0.x86_64-linux-gnu-cuda+11.6.tar.gz"
 [[SCS_GPU]]
 arch = "x86_64"
 cuda = "11.7"
-git-tree-sha1 = "1ada7a7b30f8ea091d1fa45157e239d856a72f88"
+git-tree-sha1 = "8f303de868ad1ad89755c68d147cae5f793c3dce"
 libc = "glibc"
 os = "linux"
 
     [[SCS_GPU.download]]
-    sha256 = "1cd9047b9f4f1256fadb337aa80018665f26ab5f875e0fe07d2411be6dda3c7a"
-    url = "https://github.com/JuliaBinaryWrappers/SCS_GPU_jll.jl/releases/download/SCS_GPU-v300.300.100+0/SCS_GPU.v300.300.100.x86_64-linux-gnu-cuda+11.7.tar.gz"
+    sha256 = "f96d24b75406b8405835e4c03a86c22d08cc1b49937df0df03980465e1f805e3"
+    url = "https://github.com/JuliaBinaryWrappers/SCS_GPU_jll.jl/releases/download/SCS_GPU-v300.400.0+0/SCS_GPU.v300.400.0.x86_64-linux-gnu-cuda+11.7.tar.gz"
 [[SCS_GPU]]
 arch = "x86_64"
 cuda = "11.8"
-git-tree-sha1 = "a3723e7b768e60c53f421bd3aecc5f62fccfbc13"
+git-tree-sha1 = "487b4dcc5e8d199263d7e234d4db8b2990a3fd82"
 libc = "glibc"
 os = "linux"
 
     [[SCS_GPU.download]]
-    sha256 = "2d824a450184623e0b7c1f1955cd01ba2fc809324aefe2835b99839450883176"
-    url = "https://github.com/JuliaBinaryWrappers/SCS_GPU_jll.jl/releases/download/SCS_GPU-v300.300.100+0/SCS_GPU.v300.300.100.x86_64-linux-gnu-cuda+11.8.tar.gz"
+    sha256 = "b39afe35266b7de7fc4f4571f8eb971f18b18297bf23765325c1fbb0471fdd39"
+    url = "https://github.com/JuliaBinaryWrappers/SCS_GPU_jll.jl/releases/download/SCS_GPU-v300.400.0+0/SCS_GPU.v300.400.0.x86_64-linux-gnu-cuda+11.8.tar.gz"
 [[SCS_GPU]]
 arch = "x86_64"
 cuda = "12.0"
-git-tree-sha1 = "81525b057778bdc0f08b811bb4a0dc79d1d1e2de"
+git-tree-sha1 = "e959b106a390214035f08b9ea07f462f6864d658"
 libc = "glibc"
 os = "linux"
 
     [[SCS_GPU.download]]
-    sha256 = "e774389771dc578785619222ae494c22d381b15830ccbce99c4455fbfd02e681"
-    url = "https://github.com/JuliaBinaryWrappers/SCS_GPU_jll.jl/releases/download/SCS_GPU-v300.300.100+0/SCS_GPU.v300.300.100.x86_64-linux-gnu-cuda+12.0.tar.gz"
+    sha256 = "42de73bf6f7b0a816f76afce5cecdde6165cdec9d0eb9863c7c717a5d44aa2d7"
+    url = "https://github.com/JuliaBinaryWrappers/SCS_GPU_jll.jl/releases/download/SCS_GPU-v300.400.0+0/SCS_GPU.v300.400.0.x86_64-linux-gnu-cuda+12.0.tar.gz"
 [[SCS_GPU]]
 arch = "x86_64"
 cuda = "12.1"
-git-tree-sha1 = "8ec5446cadf4d518e776ed750757be80e90b8ce0"
+git-tree-sha1 = "5761878f14ec3e8666782d9a92d074cb705514c5"
 libc = "glibc"
 os = "linux"
 
     [[SCS_GPU.download]]
-    sha256 = "d1d962cce8d0b27753647d06993acac41b217714758d7070732b96905cda60b2"
-    url = "https://github.com/JuliaBinaryWrappers/SCS_GPU_jll.jl/releases/download/SCS_GPU-v300.300.100+0/SCS_GPU.v300.300.100.x86_64-linux-gnu-cuda+12.1.tar.gz"
+    sha256 = "3224a4ad64ace8f8105114d51c13d45595ea1d4048e0c0be59b5928263ce2132"
+    url = "https://github.com/JuliaBinaryWrappers/SCS_GPU_jll.jl/releases/download/SCS_GPU-v300.400.0+0/SCS_GPU.v300.400.0.x86_64-linux-gnu-cuda+12.1.tar.gz"
 [[SCS_GPU]]
 arch = "x86_64"
 cuda = "12.2"
-git-tree-sha1 = "7e63beff101f00a3ec06b347d294d5e89bbddc89"
+git-tree-sha1 = "9bd2f151bfd9e740e5a35cf126b6bddf8ca6991b"
 libc = "glibc"
 os = "linux"
 
     [[SCS_GPU.download]]
-    sha256 = "58d75c9fedba0fddae5b3d038906e4e34630d6968e0c46507707235105a01c98"
-    url = "https://github.com/JuliaBinaryWrappers/SCS_GPU_jll.jl/releases/download/SCS_GPU-v300.300.100+0/SCS_GPU.v300.300.100.x86_64-linux-gnu-cuda+12.2.tar.gz"
+    sha256 = "d61333459b097da22c25388a66df5f2d221f32ae3c7b7f9313aed84b117c0c98"
+    url = "https://github.com/JuliaBinaryWrappers/SCS_GPU_jll.jl/releases/download/SCS_GPU-v300.400.0+0/SCS_GPU.v300.400.0.x86_64-linux-gnu-cuda+12.2.tar.gz"
 [[SCS_GPU]]
 arch = "x86_64"
 cuda = "12.3"
-git-tree-sha1 = "4633e9cb1b55145f9d6698e45d993d034a332c33"
+git-tree-sha1 = "a9a675936b87da036349f89029d12c6eae18ce10"
 libc = "glibc"
 os = "linux"
 
     [[SCS_GPU.download]]
-    sha256 = "d3ac6d7c05871655148fd431e873cdc1d9d8599a89751d30e26ffa1653f6805c"
-    url = "https://github.com/JuliaBinaryWrappers/SCS_GPU_jll.jl/releases/download/SCS_GPU-v300.300.100+0/SCS_GPU.v300.300.100.x86_64-linux-gnu-cuda+12.3.tar.gz"
+    sha256 = "4360b071a7905d403033bf92cf4779a05418f624ae2fbff036c968ea9442b448"
+    url = "https://github.com/JuliaBinaryWrappers/SCS_GPU_jll.jl/releases/download/SCS_GPU-v300.400.0+0/SCS_GPU.v300.400.0.x86_64-linux-gnu-cuda+12.3.tar.gz"
 [[SCS_GPU]]
 arch = "x86_64"
 cuda = "12.4"
-git-tree-sha1 = "0b01a7803524f0826530b557a0a483002dc15fe5"
+git-tree-sha1 = "6e956b9ebb6bd28de68549d149bbda19ba35937c"
 libc = "glibc"
 os = "linux"
 
     [[SCS_GPU.download]]
-    sha256 = "002f8a6fd69e6844760d66250683c51d297849594759bd3228297e26f57a3a70"
-    url = "https://github.com/JuliaBinaryWrappers/SCS_GPU_jll.jl/releases/download/SCS_GPU-v300.300.100+0/SCS_GPU.v300.300.100.x86_64-linux-gnu-cuda+12.4.tar.gz"
+    sha256 = "6127e7cfa921a5829df8d2ab666806269d374b4504a076f0fd3c17d7c2a82093"
+    url = "https://github.com/JuliaBinaryWrappers/SCS_GPU_jll.jl/releases/download/SCS_GPU-v300.400.0+0/SCS_GPU.v300.400.0.x86_64-linux-gnu-cuda+12.4.tar.gz"
 [[SCS_GPU]]
 arch = "x86_64"
 cuda = "12.5"
-git-tree-sha1 = "4fe848dee083e90833078c0ca29c2f01749eb1a6"
+git-tree-sha1 = "aa73a80bbd1ea4b7e120d8b361e6a91ab98aa64f"
 libc = "glibc"
 os = "linux"
 
     [[SCS_GPU.download]]
-    sha256 = "c38b85c349a5840593ad36bb9a02f1c00458264ddd07ab9c02971101579a52ab"
-    url = "https://github.com/JuliaBinaryWrappers/SCS_GPU_jll.jl/releases/download/SCS_GPU-v300.300.100+0/SCS_GPU.v300.300.100.x86_64-linux-gnu-cuda+12.5.tar.gz"
+    sha256 = "3173f3c2ee6934f40044dfaadbcbc4f78676caf80e49daa5013b39b33d519221"
+    url = "https://github.com/JuliaBinaryWrappers/SCS_GPU_jll.jl/releases/download/SCS_GPU-v300.400.0+0/SCS_GPU.v300.400.0.x86_64-linux-gnu-cuda+12.5.tar.gz"
 [[SCS_GPU]]
 arch = "x86_64"
 cuda = "12.6"
-git-tree-sha1 = "76ae1fa12863c029b8a35ad8afcb46dd65b8e6bc"
+git-tree-sha1 = "d59a3ba2c2b2acb793bb0a5cd3c10966953ae0ec"
 libc = "glibc"
 os = "linux"
 
     [[SCS_GPU.download]]
-    sha256 = "16cdfd5c93636c72b3ad4af4f0319a9f1bbbd457c20fa503bd8d4281a8ba671b"
-    url = "https://github.com/JuliaBinaryWrappers/SCS_GPU_jll.jl/releases/download/SCS_GPU-v300.300.100+0/SCS_GPU.v300.300.100.x86_64-linux-gnu-cuda+12.6.tar.gz"
+    sha256 = "965066e27f332f719ac47805016ca281eb3d1ed652f1b2b1ee2f28bd16793711"
+    url = "https://github.com/JuliaBinaryWrappers/SCS_GPU_jll.jl/releases/download/SCS_GPU-v300.400.0+0/SCS_GPU.v300.400.0.x86_64-linux-gnu-cuda+12.6.tar.gz"
 [[SCS_GPU]]
 arch = "x86_64"
 cuda = "12.8"
-git-tree-sha1 = "a0af1446fdfe24837af9c500bdb472c3132a584a"
+git-tree-sha1 = "258a1a6598a3e1a734878adafcce27289f8cfdb5"
 libc = "glibc"
 os = "linux"
 
     [[SCS_GPU.download]]
-    sha256 = "7bf81c6907b25ec875cb9a81ea4ac9ba5d0c20cdfb8783cca5db6e5eea89a70b"
-    url = "https://github.com/JuliaBinaryWrappers/SCS_GPU_jll.jl/releases/download/SCS_GPU-v300.300.100+0/SCS_GPU.v300.300.100.x86_64-linux-gnu-cuda+12.8.tar.gz"
+    sha256 = "a24f2670f76059342fc609ef3367ae2affad9ad0add413f2e315821234a329dd"
+    url = "https://github.com/JuliaBinaryWrappers/SCS_GPU_jll.jl/releases/download/SCS_GPU-v300.400.0+0/SCS_GPU.v300.400.0.x86_64-linux-gnu-cuda+12.8.tar.gz"
 [[SCS_GPU]]
 arch = "x86_64"
 cuda = "12.9"
-git-tree-sha1 = "604bebdfad32cf9812775c51f43f8db9a7ee0834"
+git-tree-sha1 = "78ff2d0773197df04da9ea23780be9d5f1dfc6c0"
 libc = "glibc"
 os = "linux"
 
     [[SCS_GPU.download]]
-    sha256 = "b38e9549cc7c6f3935e7ce25a8b42a9c3042678fa34c1be90936009e4ca9e2dd"
-    url = "https://github.com/JuliaBinaryWrappers/SCS_GPU_jll.jl/releases/download/SCS_GPU-v300.300.100+0/SCS_GPU.v300.300.100.x86_64-linux-gnu-cuda+12.9.tar.gz"
+    sha256 = "63821afb2b8be9ce0b767f9d1dcd69b3c6c4331ce41d560c5601755543a1f21e"
+    url = "https://github.com/JuliaBinaryWrappers/SCS_GPU_jll.jl/releases/download/SCS_GPU-v300.400.0+0/SCS_GPU.v300.400.0.x86_64-linux-gnu-cuda+12.9.tar.gz"
 [[SCS_GPU]]
 arch = "x86_64"
 cuda = "13.0"
-git-tree-sha1 = "3bda97284fd8ce275ce425ed4af6288a4cba9170"
+git-tree-sha1 = "38780e86961fb85a2a1d6fcbebc5f7e5b6ce9975"
 libc = "glibc"
 os = "linux"
 
     [[SCS_GPU.download]]
-    sha256 = "1000a7d06be0885707e17c312792bc16f1e20510701d975e7febe9cb2062d01e"
-    url = "https://github.com/JuliaBinaryWrappers/SCS_GPU_jll.jl/releases/download/SCS_GPU-v300.300.100+0/SCS_GPU.v300.300.100.x86_64-linux-gnu-cuda+13.0.tar.gz"
+    sha256 = "fb91922b85ce45ad96e700151c08845a4e32f8989796f1fc031e0ba87680b1af"
+    url = "https://github.com/JuliaBinaryWrappers/SCS_GPU_jll.jl/releases/download/SCS_GPU-v300.400.0+0/SCS_GPU.v300.400.0.x86_64-linux-gnu-cuda+13.0.tar.gz"
 [[SCS_GPU]]
 arch = "x86_64"
 cuda = "13.1"
-git-tree-sha1 = "8966a76f9ba6b92bb8ec3d090ea9edf482fdc5cb"
+git-tree-sha1 = "4651a85935c7f87be24b4390230a88ed58f1a08d"
 libc = "glibc"
 os = "linux"
 
     [[SCS_GPU.download]]
-    sha256 = "ce63770ee153c38d2ebf09a4e21fc133c994497d216321b34de7ac7cf4da56dd"
-    url = "https://github.com/JuliaBinaryWrappers/SCS_GPU_jll.jl/releases/download/SCS_GPU-v300.300.100+0/SCS_GPU.v300.300.100.x86_64-linux-gnu-cuda+13.1.tar.gz"
+    sha256 = "4683cbfc9232ceed44114c5fb801a949b7aed65be7494e258b48910d98eb2761"
+    url = "https://github.com/JuliaBinaryWrappers/SCS_GPU_jll.jl/releases/download/SCS_GPU-v300.400.0+0/SCS_GPU.v300.400.0.x86_64-linux-gnu-cuda+13.1.tar.gz"
 [[SCS_GPU]]
 arch = "x86_64"
 cuda = "13.2"
-git-tree-sha1 = "d3f28459a46fc2cf1df26e2e4b412d8034005fe8"
+git-tree-sha1 = "1a521f0104488b5c5df1cb4e95ce314d48821f07"
 libc = "glibc"
 os = "linux"
 
     [[SCS_GPU.download]]
-    sha256 = "1181fe165961fb50105a4451b4cb7afe332da77954bbfa92e107fe57856e1b24"
-    url = "https://github.com/JuliaBinaryWrappers/SCS_GPU_jll.jl/releases/download/SCS_GPU-v300.300.100+0/SCS_GPU.v300.300.100.x86_64-linux-gnu-cuda+13.2.tar.gz"
+    sha256 = "2da1cc7cbd2654749a0af48210ad40cfd64628619ba5bca248e9d2281dd27ee1"
+    url = "https://github.com/JuliaBinaryWrappers/SCS_GPU_jll.jl/releases/download/SCS_GPU-v300.400.0+0/SCS_GPU.v300.400.0.x86_64-linux-gnu-cuda+13.2.tar.gz"
 [[SCS_GPU]]
 arch = "x86_64"
 cuda = "13.3"
-git-tree-sha1 = "cc760ab4cc158ed8a30150fd6588ea41698c9838"
+git-tree-sha1 = "2a68c96e49f017ff7b98f13e68e943b3d69a0075"
 libc = "glibc"
 os = "linux"
 
     [[SCS_GPU.download]]
-    sha256 = "871953cb4d6bc54328c308f69aa645d89437f419d7ddc9f99805a6fdf148c3d7"
-    url = "https://github.com/JuliaBinaryWrappers/SCS_GPU_jll.jl/releases/download/SCS_GPU-v300.300.100+0/SCS_GPU.v300.300.100.x86_64-linux-gnu-cuda+13.3.tar.gz"
+    sha256 = "aa6f11775ac4d08d3d8241d6b6775e98574cadbfe1ae4973aaf9095685fac159"
+    url = "https://github.com/JuliaBinaryWrappers/SCS_GPU_jll.jl/releases/download/SCS_GPU-v300.400.0+0/SCS_GPU.v300.400.0.x86_64-linux-gnu-cuda+13.3.tar.gz"
 [[SCS_GPU]]
 arch = "x86_64"
 cuda = "13.4"
-git-tree-sha1 = "13a3e3e26d2d3a1ac300887979a1bca4e64a37a4"
+git-tree-sha1 = "e183ca8a9fdfa5f133677d776a957bfb5e881314"
 libc = "glibc"
 os = "linux"
 
     [[SCS_GPU.download]]
-    sha256 = "599298de26a6225445aee0e424a726b1b7127f68eea182d7f3dacfa38eb3828f"
-    url = "https://github.com/JuliaBinaryWrappers/SCS_GPU_jll.jl/releases/download/SCS_GPU-v300.300.100+0/SCS_GPU.v300.300.100.x86_64-linux-gnu-cuda+13.4.tar.gz"
+    sha256 = "74b67930f0bd0a003be9c94e641b6063caeaad1341cc4218adf47f4d22310678"
+    url = "https://github.com/JuliaBinaryWrappers/SCS_GPU_jll.jl/releases/download/SCS_GPU-v300.400.0+0/SCS_GPU.v300.400.0.x86_64-linux-gnu-cuda+13.4.tar.gz"
+[[SCS_GPU]]
+arch = "x86_64"
+cuda = "13.5"
+git-tree-sha1 = "2c79b024d777c73ecde1e1e08a4253b4e8e19060"
+libc = "glibc"
+os = "linux"
+
+    [[SCS_GPU.download]]
+    sha256 = "ae61e0a98def1b8fae24a46b1aad3791bc2f0fa030cffc74785e32e0bbb9c05a"
+    url = "https://github.com/JuliaBinaryWrappers/SCS_GPU_jll.jl/releases/download/SCS_GPU-v300.400.0+0/SCS_GPU.v300.400.0.x86_64-linux-gnu-cuda+13.5.tar.gz"
